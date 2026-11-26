@@ -15,8 +15,8 @@ function Points() {
   const { positions, colors, base } = useMemo(() => {
     const positions = new Float32Array(COUNT * 3);
     const colors = new Float32Array(COUNT * 3);
-    const mint = new THREE.Color("#5eead4");
-    const slate = new THREE.Color("#475569");
+    const mint = new THREE.Color("#0f766e");
+    const slate = new THREE.Color("#b8b2a3");
     for (let i = 0; i < COUNT; i++) {
       // distribute on a wide, shallow disc
       const r = Math.sqrt(Math.random()) * 9;

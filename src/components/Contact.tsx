@@ -189,7 +189,7 @@ export default function Contact() {
 
           <p role="status" className="min-h-5 text-center text-xs text-muted">
             {status === "error" && (
-              <span className="text-red-400">
+              <span className="text-red-600">
                 Something went wrong — try LinkedIn instead.
               </span>
             )}

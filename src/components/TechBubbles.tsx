@@ -36,9 +36,9 @@ const TECH = [
 ];
 
 const PALETTE = [
-  { bg: "#101828", fg: "#5eead4" },
-  { bg: "#5eead4", fg: "#0a0f1c" },
-  { bg: "#1e293b", fg: "#e6edf3" },
+  { bg: "#15191f", fg: "#5eead4" },
+  { bg: "#0f766e", fg: "#ffffff" },
+  { bg: "#ffffff", fg: "#15191f" },
 ];
 
 /** Equirectangular label texture — text sits at u=0.25, which faces +z. */
@@ -174,7 +174,7 @@ function Scene({ pointer, paused }: { pointer: PointerRef; paused: boolean }) {
     <>
       <ambientLight intensity={0.9} />
       <directionalLight position={[6, 10, 12]} intensity={1.6} />
-      <pointLight position={[-10, -4, 8]} intensity={60} color="#5eead4" />
+      <pointLight position={[-10, -4, 8]} intensity={40} color="#14b8a6" />
       <Physics gravity={[0, 0, 0]} paused={paused}>
         <Pointer pointer={pointer} />
         {bubbles.map((b) => (

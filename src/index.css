@@ -5,13 +5,14 @@
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
 
-  --color-background: #0a0f1c;
-  --color-surface: #101828;
-  --color-border: #1e293b;
-  --color-foreground: #e6edf3;
-  --color-muted: #8b98a9;
-  --color-accent: #5eead4;
-  --color-accent-soft: #5eead41a;
+  --color-background: #f7f5f0;
+  --color-surface: #ffffff;
+  --color-border: #e4dfd3;
+  --color-foreground: #15191f;
+  --color-muted: #5d6470;
+  --color-accent: #0f766e;
+  --color-accent-bright: #14b8a6;
+  --color-accent-soft: #0f766e14;
 }
 
 html {
@@ -30,4 +31,9 @@ body {
   * {
     cursor: none !important;
   }
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: #ffffff;
 }

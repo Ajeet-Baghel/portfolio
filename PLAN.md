@@ -13,7 +13,7 @@ Personal portfolio for **Ajeet Baghel** — inspired by modern animated develope
 
 ## Design Direction (differentiated from reference)
 
-- Dark-first theme: deep near-black navy + mint accent (reference uses black+purple)
+- Light theme: warm paper off-white + ink text + deep teal accent (reference is dark black+purple)
 - Typography: Space Grotesk (display) + Inter (body) — not Geist
 - Asymmetric editorial layout: sticky section labels, bento project cards — not centered marquees
 - Intro: quick name/title reveal, not a terminal loading screen

@@ -9,13 +9,13 @@ import * as THREE from "three";
  */
 
 const COLORS = {
-  head: "#101828",
-  snout: "#1e293b",
-  horn: "#e6edf3",
+  head: "#1c2430",
+  snout: "#2b3543",
+  horn: "#d6cbb0",
   sclera: "#e6edf3",
   pupil: "#0a0f1c",
   nostril: "#0a0f1c",
-  ring: "#5eead4",
+  ring: "#14b8a6",
 };
 
 function Horn() {
