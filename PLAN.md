@@ -37,12 +37,12 @@ One commit per feature — `feat:`, `chore:`, `fix:` prefixes, linked to GitHub 
 
 ## Roadmap / Issues
 
-- [ ] Scaffold: Vite + React + TS + Tailwind + deps
-- [ ] Layout shell: navbar, smooth scroll, section scaffolding
-- [ ] Hero + intro reveal
-- [ ] About + Tech Stack
-- [ ] Projects
-- [ ] Experience + Contact + Footer
-- [ ] 3D particles + scroll animations + cursor polish
+- [x] Scaffold: Vite + React + TS + Tailwind + deps
+- [x] Layout shell: navbar, smooth scroll, section scaffolding
+- [x] Hero + intro reveal
+- [x] About + Tech Stack
+- [x] Projects
+- [x] Experience + Contact + Footer
+- [x] 3D particles + scroll animations + cursor polish
 - [ ] Responsive/a11y/SEO polish
 - [ ] Deploy to Vercel
