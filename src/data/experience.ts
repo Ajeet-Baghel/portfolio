@@ -1,10 +1,9 @@
 /**
- * Work + education timeline — newest first.
- * TODO: replace placeholder entries with real history.
+ * Work, leadership + education timeline — newest first.
  */
 
 export interface ExperienceItem {
-  kind: "work" | "education";
+  kind: "work" | "leadership" | "education";
   role: string;
   org: string;
   period: string;
@@ -16,37 +15,38 @@ export interface ExperienceItem {
 export const experience: ExperienceItem[] = [
   {
     kind: "work",
-    role: "Software Engineer",
-    org: "Your Company",
-    period: "2024 — Present",
-    location: "Remote",
+    role: "LLM Post-Training Intern",
+    org: "Ethara AI",
+    period: "Jan 2026 — Feb 2026",
+    location: "Gurugram",
     points: [
-      "Own the frontend for a customer-facing dashboard used daily by thousands of users.",
-      "Cut initial bundle size ~40% with route-level code splitting and lazy-loaded charts.",
-      "Built a shared component library with motion primitives adopted across teams.",
+      "Contributed to data preparation and evaluation tasks on AI and data projects supporting Large Language Model post-training workflows.",
+      "Prepared and curated training data, and evaluated model outputs for accuracy, quality and instruction-following against project guidelines.",
     ],
-    tags: ["React", "TypeScript", "Tailwind"],
+    tags: ["LLM Post-Training", "Data Curation", "Model Evaluation"],
   },
   {
-    kind: "work",
-    role: "Frontend Developer Intern",
-    org: "Previous Company",
-    period: "2023 — 2024",
-    location: "India",
+    kind: "leadership",
+    role: "President",
+    org: "Gita Club (IYF-GWL)",
+    period: "2+ years",
+    location: "Gwalior",
     points: [
-      "Shipped responsive marketing pages and an onboarding flow with A/B tested variants.",
-      "Wrote integration tests that caught regressions before release.",
+      "Led student coordination for over two years — organized and hosted cultural and spiritual events.",
+      "Coordinated with departmental in-charges and club members to plan and run events.",
     ],
-    tags: ["Next.js", "Jest", "Figma"],
+    tags: ["Leadership", "Event Management"],
   },
   {
     kind: "education",
-    role: "B.Tech, Computer Science",
-    org: "Your University",
-    period: "2020 — 2024",
+    role: "B.Tech, Computer Science Engineering",
+    org: "Shri Ram Institute of Information Technology (RGPV)",
+    period: "2022 — 2026",
+    location: "Gwalior",
     points: [
-      "Focused on data structures, web systems and computer graphics.",
-      "Led the college coding club's web team.",
+      "Strong foundation in data structures & algorithms, OOP and databases.",
+      "Certified: Java Data Structures & Algorithms — NPTEL (IIT Madras); Full Stack Web Development — Coding Thinker, Gwalior.",
+      "NCC C-Certificate (B Grade).",
     ],
   },
 ];

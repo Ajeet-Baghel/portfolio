@@ -37,7 +37,7 @@ export default function Intro() {
           aria-hidden
         >
           <div className="relative">
-            <h1 className="flex overflow-hidden font-display text-4xl font-bold tracking-tight md:text-6xl">
+            <h1 className="flex overflow-hidden font-display text-5xl md:text-7xl">
               {NAME.split("").map((ch, i) => (
                 <motion.span
                   key={i}

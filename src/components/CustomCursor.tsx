@@ -64,7 +64,8 @@ export default function CustomCursor() {
         className="pointer-events-none fixed left-0 top-0 z-[999] opacity-0 transition-opacity duration-200"
         aria-hidden
       >
-        <div className="custom-cursor-dot -ml-1 -mt-1 h-2 w-2 rounded-full bg-accent transition-transform duration-150 data-[hover=true]:scale-[2.5]" />
+        {/* solid cream with a thin dark outline — readable on the galaxy and on light buttons */}
+        <div className="custom-cursor-dot -ml-3.5 -mt-3.5 h-7 w-7 rounded-full bg-[#f5ecd7] shadow-[0_0_0_2px_rgba(22,25,31,0.85),0_0_18px_rgba(245,236,215,0.6)] transition-transform duration-150 data-[hover=true]:scale-[1.4]" />
       </div>
       {/* trailing ring */}
       <div
@@ -72,7 +73,7 @@ export default function CustomCursor() {
         className="pointer-events-none fixed left-0 top-0 z-[998] opacity-0 transition-opacity duration-200"
         aria-hidden
       >
-        <div className="custom-cursor-ring -ml-5 -mt-5 h-10 w-10 rounded-full border border-accent/50 transition-all duration-200 data-[hover=true]:-ml-7 data-[hover=true]:-mt-7 data-[hover=true]:h-14 data-[hover=true]:w-14 data-[hover=true]:border-accent/80 data-[hover=true]:bg-accent-soft" />
+        <div className="custom-cursor-ring -ml-9 -mt-9 h-18 w-18 rounded-full border-2 border-[#f5ecd7]/70 transition-all duration-200 data-[hover=true]:-ml-12 data-[hover=true]:-mt-12 data-[hover=true]:h-24 data-[hover=true]:w-24 data-[hover=true]:border-[#f5ecd7] data-[hover=true]:bg-[#f5ecd7]/15" />
       </div>
     </>
   );

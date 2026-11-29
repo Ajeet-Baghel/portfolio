@@ -5,7 +5,6 @@ import Magnetic from "./Magnetic";
 import { profile } from "../data/profile";
 
 const BullCharacter = lazy(() => import("./BullCharacter"));
-const ParticleField = lazy(() => import("./ParticleField"));
 
 const linkedin = profile.socials.find((s) => s.label === "LinkedIn")!.url;
 
@@ -28,71 +27,48 @@ const item: Variants = {
 export default function Hero() {
   return (
     <section className="relative overflow-hidden">
-      {/* particle backdrop + grid + glow, faded out toward the edges */}
-      <motion.div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_center,black_35%,transparent_75%)]"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.5, duration: 1.5 }}
-      >
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,var(--color-border)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-border)_1px,transparent_1px)] bg-[size:64px_64px] opacity-40" />
-        <div className="absolute left-1/2 top-1/3 h-[480px] w-[720px] -translate-x-1/2 rounded-full bg-accent/10 blur-[120px]" />
-        <div className="absolute inset-0">
-          <Suspense fallback={null}>
-            <ParticleField />
-          </Suspense>
-        </div>
-      </motion.div>
-
       <div className="relative mx-auto grid min-h-screen max-w-6xl items-center gap-10 px-6 pt-16 lg:grid-cols-[1.15fr_1fr]">
         <motion.div variants={container} initial="hidden" animate="show">
-          <motion.div
-            variants={item}
-            className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent-soft px-3 py-1 text-xs text-accent"
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-            </span>
-            Available for new opportunities
-          </motion.div>
-
           <motion.p
             variants={item}
-            className="font-mono text-sm tracking-wide text-accent"
+            className="mb-8 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs text-muted"
           >
-            Hi, my name is
+            <span>Gwalior, India</span>
+            <span aria-hidden className="h-px w-6 bg-border" />
+            <span>B.Tech CSE, 2026</span>
+            <span aria-hidden className="h-px w-6 bg-border" />
+            <span className="text-accent">Open to work</span>
           </motion.p>
 
           <motion.h1
             variants={item}
-            className="mt-4 font-display text-5xl font-bold tracking-tight md:text-7xl"
+            className="font-display text-6xl leading-[0.95] md:text-8xl"
           >
             Ajeet Baghel
           </motion.h1>
 
           <motion.h2
             variants={item}
-            className="mt-3 font-display text-3xl font-semibold tracking-tight text-muted md:text-5xl"
+            className="mt-4 font-display text-3xl italic text-muted md:text-5xl"
           >
-            I build interactive web experiences.
+            I build AI-powered full-stack apps.
           </motion.h2>
 
           <motion.p
             variants={item}
             className="mt-6 max-w-xl text-lg leading-relaxed text-muted"
           >
-            Software Engineer focused on performant frontends — React,
-            TypeScript, animation and 3D graphics. Currently crafting polished,
-            accessible interfaces that feel alive.
+            CSE graduate (2026) working across Java, Spring Boot and React —
+            from RAG pipelines with Spring AI and pgvector to full-stack apps
+            on Node.js and MongoDB. Previously an LLM post-training intern at
+            Ethara AI.
           </motion.p>
 
           <motion.div variants={item} className="mt-10 flex flex-wrap gap-4">
             <Magnetic>
               <a
                 href="#projects"
-                className="group inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-background transition-transform hover:-translate-y-0.5"
+                className="group inline-flex items-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-medium text-background transition-colors hover:bg-accent-bright"
               >
                 View my work
                 <ArrowRight
@@ -106,7 +82,7 @@ export default function Hero() {
                 href={linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-accent/50 hover:text-accent"
+                className="inline-flex items-center rounded-md border border-border px-6 py-3 text-sm font-medium text-foreground transition-colors hover:border-accent/60"
               >
                 Connect on LinkedIn
               </a>
@@ -115,7 +91,7 @@ export default function Hero() {
         </motion.div>
 
         <motion.div
-          className="hidden h-[380px] lg:block"
+          className="hidden h-[500px] min-w-0 lg:block"
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 2.3, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}

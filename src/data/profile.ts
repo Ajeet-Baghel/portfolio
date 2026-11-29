@@ -2,8 +2,9 @@
 
 export const profile = {
   name: "Ajeet Baghel",
-  role: "Software Engineer",
-  email: "", // TODO: fill in before wiring the contact form
+  role: "Software Engineer · Java & AI",
+  location: "Gwalior, Madhya Pradesh",
+  email: "ajeetbaghel5565@gmail.com",
   socials: [
     {
       label: "LinkedIn",

@@ -28,7 +28,7 @@ const socialIcon = { LinkedIn: Linkedin, GitHub: Github } as const;
 type Status = "idle" | "sending" | "sent" | "error";
 
 const field =
-  "w-full rounded-lg border border-border bg-background/60 px-4 py-3 text-sm text-foreground placeholder:text-muted/60 outline-none transition-colors focus:border-accent/70 focus:ring-2 focus:ring-accent/20";
+  "w-full rounded-md border border-border bg-background/60 px-4 py-3 text-sm text-foreground placeholder:text-muted/60 outline-none transition-colors focus:border-accent/70 focus:ring-2 focus:ring-accent/20";
 
 export default function Contact() {
   const formRef = useRef<HTMLFormElement>(null);
@@ -78,14 +78,15 @@ export default function Contact() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
-          <h3 className="font-display text-4xl font-bold leading-[1.05] tracking-tight md:text-5xl">
+          <h3 className="font-display text-5xl leading-[1.02] md:text-6xl">
             Let's build
             <br />
-            something <span className="text-accent">great.</span>
+            something <span className="italic text-accent">great.</span>
           </h3>
           <p className="mt-6 max-w-md leading-relaxed text-muted">
-            Open to full-time roles, freelance work and interesting
-            collaborations. Drop a message — I usually reply within a day.
+            Graduating in 2026 and open to full-time software engineering
+            roles — especially backend and AI. Drop a message and I'll get
+            back to you soon.
           </p>
 
           <ul className="mt-10 space-y-3">
@@ -97,7 +98,7 @@ export default function Contact() {
                     href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center justify-between rounded-xl border border-border bg-surface px-5 py-4 transition-colors hover:border-accent/50"
+                    className="group flex items-center justify-between rounded-md border border-border bg-surface px-5 py-4 transition-colors hover:border-accent/50"
                   >
                     <span className="flex items-center gap-3 text-sm">
                       {Icon && <Icon size={18} className="text-accent" />}
@@ -121,7 +122,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.6, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="space-y-4 rounded-2xl border border-border bg-surface p-6 md:p-8"
+          className="space-y-4 rounded-md border border-border bg-surface p-6 md:p-8"
         >
           <div className="grid gap-4 sm:grid-cols-2">
             <label className="block">
@@ -166,7 +167,7 @@ export default function Contact() {
           <button
             type="submit"
             disabled={status === "sending"}
-            className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-background transition-transform hover:-translate-y-0.5 disabled:opacity-60"
+            className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-medium text-background transition-colors hover:bg-accent-bright disabled:opacity-60"
           >
             {status === "sending" ? (
               <>
@@ -189,7 +190,7 @@ export default function Contact() {
 
           <p role="status" className="min-h-5 text-center text-xs text-muted">
             {status === "error" && (
-              <span className="text-red-600">
+              <span className="text-red-400">
                 Something went wrong — try LinkedIn instead.
               </span>
             )}

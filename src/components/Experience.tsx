@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion, useScroll, useSpring } from "framer-motion";
-import { Briefcase, GraduationCap } from "lucide-react";
+import { Briefcase, GraduationCap, Users } from "lucide-react";
 import Section from "./Section";
 import { experience } from "../data/experience";
 
@@ -31,7 +31,12 @@ export default function Experience() {
         />
 
         {experience.map((item) => {
-          const Icon = item.kind === "education" ? GraduationCap : Briefcase;
+          const Icon =
+            item.kind === "education"
+              ? GraduationCap
+              : item.kind === "leadership"
+                ? Users
+                : Briefcase;
           return (
             <motion.li
               key={item.role + item.org}
@@ -46,9 +51,9 @@ export default function Experience() {
               </span>
 
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <h3 className="font-display text-xl font-semibold tracking-tight">
+                <h3 className="font-display text-2xl leading-tight">
                   {item.role}{" "}
-                  <span className="text-accent">@ {item.org}</span>
+                  <span className="italic text-accent">at {item.org}</span>
                 </h3>
                 <p className="font-mono text-xs uppercase tracking-wider text-muted">
                   {item.period}
@@ -66,16 +71,9 @@ export default function Experience() {
               </ul>
 
               {item.tags && (
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {item.tags.map((t) => (
-                    <li
-                      key={t}
-                      className="rounded-full border border-border px-2.5 py-0.5 font-mono text-[11px] text-muted"
-                    >
-                      {t}
-                    </li>
-                  ))}
-                </ul>
+                <p className="mt-4 font-mono text-[11px] text-muted/80">
+                  {item.tags.join(" / ")}
+                </p>
               )}
             </motion.li>
           );

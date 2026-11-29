@@ -15,30 +15,31 @@ import * as THREE from "three";
  */
 
 const TECH = [
-  "React",
-  "TypeScript",
-  "Next.js",
-  "Node.js",
-  "Three.js",
-  "GSAP",
-  "Tailwind",
-  "Python",
   "Java",
-  "Docker",
+  "Spring Boot",
+  "Spring AI",
+  "RAG",
+  "Gemini",
+  "pgvector",
   "Postgres",
   "MongoDB",
-  "Git",
-  "Figma",
-  "Vite",
-  "AWS",
+  "React",
+  "Next.js",
+  "Node.js",
   "Express",
+  "Tailwind",
+  "NATS",
+  "Keycloak",
+  "JWT",
   "SQL",
+  "Git",
+  "AWS",
 ];
 
 const PALETTE = [
-  { bg: "#15191f", fg: "#5eead4" },
-  { bg: "#0f766e", fg: "#ffffff" },
-  { bg: "#ffffff", fg: "#15191f" },
+  { bg: "#262b34", fg: "#5eead4" },
+  { bg: "#2dd4bf", fg: "#16191f" },
+  { bg: "#e8eaed", fg: "#16191f" },
 ];
 
 /** Equirectangular label texture — text sits at u=0.25, which faces +z. */
@@ -54,7 +55,7 @@ function makeTexture(label: string, bg: string, fg: string) {
   ctx.textBaseline = "middle";
   let size = 96;
   const font = (s: number) =>
-    `700 ${s}px "Space Grotesk", ui-sans-serif, sans-serif`;
+    `600 ${s}px "IBM Plex Sans", ui-sans-serif, sans-serif`;
   ctx.font = font(size);
   while (ctx.measureText(label).width > 250 && size > 36) {
     size -= 4;
@@ -174,7 +175,7 @@ function Scene({ pointer, paused }: { pointer: PointerRef; paused: boolean }) {
     <>
       <ambientLight intensity={0.9} />
       <directionalLight position={[6, 10, 12]} intensity={1.6} />
-      <pointLight position={[-10, -4, 8]} intensity={40} color="#14b8a6" />
+      <pointLight position={[-10, -4, 8]} intensity={60} color="#2dd4bf" />
       <Physics gravity={[0, 0, 0]} paused={paused}>
         <Pointer pointer={pointer} />
         {bubbles.map((b) => (

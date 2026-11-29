@@ -34,10 +34,10 @@ export default function Navbar() {
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a
           href="#top"
-          className="font-display text-lg font-bold tracking-tight"
+          className="font-display text-2xl leading-none"
           onClick={() => setOpen(false)}
         >
-          Ajeet<span className="text-accent">.</span>
+          Ajeet Baghel
         </a>
 
         <ul className="hidden items-center gap-8 md:flex">
@@ -56,9 +56,9 @@ export default function Navbar() {
               href={linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-accent/40 px-4 py-1.5 text-sm text-accent transition-colors hover:bg-accent-soft"
+              className="text-sm text-foreground underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent"
             >
-              Connect
+              LinkedIn ↗
             </a>
           </li>
         </ul>
